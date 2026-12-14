@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="claude:viewport-fit-sides" content="cover">
+    <title>RoboDEJ</title>
+    <meta name="claude:search" content="Juego para aprender a programar escribiendo instrucciones a un robot en un mapa isométrico de bloques, al estilo Lightbot. Tiene 16 niveles, dos robots, editor de código con puntos de parada, errores explicados y una biblioteca de conceptos con ejemplos en Python y C++. Dibujos a mano tipo garabato sobre papel.">
+    <link rel="stylesheet" href="css/estilos.css?v=etapa2-corregida">
+</head>
+<body>
+
+    <!-- Cada pantalla es un <main>; la app muestra una a la vez -->
+    <main id="pantalla-perfiles" class="pantalla cielo" hidden></main>
+    <main id="pantalla-menu" class="pantalla cielo" hidden></main>
+    <main id="pantalla-niveles" class="pantalla cielo niveles" hidden></main>
+    <main id="pantalla-juego" class="pantalla juego" hidden></main>
+    <main id="pantalla-guia" class="pantalla" hidden></main>
+    <main id="pantalla-biblioteca" class="pantalla" hidden></main>
+    <main id="pantalla-libre" class="pantalla cielo" hidden></main>
+    <main id="pantalla-compilador" class="pantalla" hidden></main>
+    <main id="pantalla-laboratorio" class="pantalla" hidden></main>
+    <main id="pantalla-creditos" class="pantalla cielo" hidden></main>
+
+    <!-- Librería de dibujo a mano (MIT) -->
+    <script src="lib/rough.js?v=etapa2-corregida"></script>
+
+    <!-- Configuración -->
+    <script src="js/config.js?v=etapa2-corregida"></script>
+
+    <!-- Compilador -->
+    <script src="js/compilador/tokens.js?v=etapa2-corregida"></script>
+    <script src="js/compilador/tokenizador.js?v=etapa2-corregida"></script>
+    <script src="js/compilador/automata.js?v=etapa2-corregida"></script>
+    <script src="js/compilador/semantico.js?v=etapa2-corregida"></script>
+    <script src="js/compilador/errores.js?v=etapa2-corregida"></script>
+    <script src="js/compilador/compilador.js?v=etapa2-corregida"></script>
+    <script src="js/compilador/traductor.js?v=etapa2-corregida"></script>
+
+    <!-- Motor -->
+    <script src="js/motor/mundo.js?v=etapa2-corregida"></script>
+    <script src="js/motor/interprete.js?v=etapa2-corregida"></script>
+
+    <!-- Datos -->
+    <script src="js/datos/niveles.js?v=etapa2-corregida"></script>
+    <script src="js/datos/conceptos.js?v=etapa2-corregida"></script>
+    <script src="js/datos/guia.js?v=etapa2-corregida"></script>
+    <script src="js/datos/ejercicios.js?v=etapa2-corregida"></script>
+
+    <!-- Gráficos -->
+    <script src="js/grafico/dibujo.js?v=etapa2-corregida"></script>
+    <script src="js/grafico/sprites.js?v=etapa2-corregida"></script>
+    <script src="js/grafico/escena.js?v=etapa2-corregida"></script>
+
+    <!-- Interfaz -->
+    <script src="js/ui/util.js?v=etapa2-corregida"></script>
+    <script src="js/ui/sonido.js?v=etapa2-corregida"></script>
+    <script src="js/ui/guardado.js?v=etapa2-corregida"></script>
+    <script src="js/ui/editor.js?v=etapa2-corregida"></script>
+    <script src="js/ui/paleta.js?v=etapa2-corregida"></script>
+    <script src="js/ui/ventanas.js?v=etapa2-corregida"></script>
+    <script src="js/ui/juego.js?v=etapa2-corregida"></script>
+    <script src="js/ui/pantallas.js?v=etapa2-corregida"></script>
+    <script src="js/ui/laboratorio.js?v=etapa2-corregida"></script>
+    <script src="js/app.js?v=etapa2-corregida"></script>
+</body>
+</html>

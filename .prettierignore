@@ -1,0 +1,5 @@
+lib/
+js/datos/
+js/compilador/tokens.js
+js/compilador/errores.js
+*.md
